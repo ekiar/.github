@@ -1,11 +1,13 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="EKIAR" width="100%">
+  <a href="https://ekiarstudio.com/en/"><img src="assets/banner.jpg" alt="EKIAR · house of EKIAR Studio" width="100%"></a>
 </p>
 
-**EKIAR** is the house behind **[EKIAR Studio](https://github.com/ekiarstudio)**.
+**EKIAR** is the house behind **[EKIAR Studio](https://ekiarstudio.com/en/)**.
 
 Here we take on creative and development commissions and handle commercial licences for EKIAR Studio's work. For our apps, 3D and games, head over to the studio:
 
-→ **[ekiarstudio.com](https://ekiarstudio.com)** · **[github.com/ekiarstudio](https://github.com/ekiarstudio)**
+→ **[ekiarstudio.com](https://ekiarstudio.com/en/)** · **[github.com/ekiarstudio](https://github.com/ekiarstudio)**
+
+**Commissions & commercial licences:** [business@ekiarstudio.com](mailto:business@ekiarstudio.com) · [Contact form](https://ekiarstudio.com/en/contact/)
 
 <sub>Spain 🇪🇸</sub>
